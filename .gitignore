@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Flask App specifics
+uploads/*
+!uploads/.gitkeep
+static/plot_*.png
+static/prediction_plot.png
+
+# IDE / OS specifics
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Datasets
+dataset/
